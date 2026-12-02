@@ -1,0 +1,30 @@
+# Gradle y compilación de todos los proyectos
+.gradle/
+.kotlin/
+build/
+
+# Configuración local y claves
+local.properties
+*.iml
+*.jks
+*.keystore
+.env
+keystore.properties
+
+# Bases de datos locales de los servicios
+/backend/*/data/
+*.mv.db
+*.trace.db
+
+# Android Studio e IDEs
+.idea/
+*.iws
+*.ipr
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
