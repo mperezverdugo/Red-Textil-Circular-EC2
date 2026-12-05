@@ -119,3 +119,11 @@ flowchart LR
   
 ## 4. Cómo ejecutar
 Abrir el proyecto en Android Studio (`JDK 17`, `AGP 8.5.2`) y ejecutar en emulador/dispositivo (`API 24+`), o compilar con `./gradlew assembleDebug`.
+
+## 5. Disponibilidad del servidor (Entorno académico AWS EC2)
+Esta aplicación corresponde a un **proyecto académico** cuyo backend (microservicios Spring Boot `ms-usuarios` y `ms-mercado`) está desplegado en una instancia **AWS EC2**.
+
+* **Disponibilidad de la instancia:** al tratarse de un entorno académico, el servidor en la nube **no permanece encendido 24/7** y se habilita durante las sesiones de demostración y evaluación.
+* **Comportamiento con el servidor encendido:** funcionamiento completo (autenticación con JWT, creación/edición de productos, mensajería en tiempo real, moderación administrativa y módulo educativo de Wikipedia).
+* **Comportamiento con el servidor apagado:** la app permite abrir, iniciar sesión con los accesos demo, explorar datos precargados en SQLite (Room) y consultar la API externa de Wikipedia, pero las operaciones que requieren persistencia y token JWT en el servidor (crear/editar/eliminar productos, enviar mensajes nuevos y moderar fichas desde Administración) mostrarán aviso de conexión.
+* **Ejecución local alternativa:** el código fuente completo de ambos microservicios se encuentra en `backend/ms-usuarios` y `backend/ms-mercado` en caso de requerir levantarlos de forma local con `./gradlew bootRun`.
