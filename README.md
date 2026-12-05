@@ -101,20 +101,21 @@ flowchart LR
     EA --> FE
     CA --> B
 ```
-![Diagrama de flujos de navegación](docs/diagramas/navegacion.png)
-### Capturas de pantalla
-> Ruta sugerida en el repositorio: `docs/capturas/`. Reemplaza cada archivo cuando tomes las capturas reales:
-
-- **Bienvenida y Login (`docs/capturas/01_bienvenida_login.png`):** Identidad visual institucional y accesos demo.
-  ![Bienvenida y Login](docs/capturas/01_bienvenida_login.png)
-- **Registro Guiado (`docs/capturas/02_registro_guiado.png`):** Barra de 4 pasos, rubros y selector Región → Comuna.
-  ![Registro Guiado](docs/capturas/02_registro_guiado.png)
-- **Inicio y Catálogo (`docs/capturas/03_inicio_catalogo.png`):** Estado de ficha, grilla de productos y detalle con carrusel.
-  ![Inicio y Catálogo](docs/capturas/03_inicio_catalogo.png)
-- **Mensajes y Perfil (`docs/capturas/04_mensajes_perfil.png`):** Chat interno, modo sin conexión (`BannerSinConexion`) y baja voluntaria.
-  ![Mensajes y Perfil](docs/capturas/04_mensajes_perfil.png)
-- **Módulo Administración (`docs/capturas/05_admin_panel.png`):** Métricas, filtros por estado y auditoría de correos.
-  ![Panel de Administración](docs/capturas/05_admin_panel.png)
-
+- **Bienvenida y Login (`docs/capturas/01_bienvenida_login.png`)
+  ![Bienvenida y Login](docs/capturas/bienvenida_login.png)
+- **Registro Guiado (`docs/capturas/02_registro_guiado.png`)
+  ![Registro Guiado](docs/capturas/datos.png)
+- ![Registro Guiado](docs/capturas/emprendimiento.png)
+- ![Registro Guiado](docs/capturas/ubicacion_contacto.png)
+- ![Registro Guiado](docs/capturas/confirmacion.png)
+- **Inicio y Catálogo (`docs/capturas/03_inicio_catalogo.png`)
+  ![Inicio y Catálogo](docs/capturas/catalogo.png)
+- **Mensajes y Perfil (`docs/capturas/04_mensajes_perfil.png`)
+  ![Mensajes y Perfil](docs/capturas/mensajes_perfil.png)
+- **Módulo Administración (`docs/capturas/05_admin_panel.png`)
+  ![Panel de Administración](docs/capturas/panel_control.png)
+  ![Panel de Administración](docs/capturas/emprendimientos.png)
+- ![Panel de Administración](docs/capturas/automatizacion.png)
+  
 ## 4. Cómo ejecutar
 Abrir el proyecto en Android Studio (`JDK 17`, `AGP 8.5.2`) y ejecutar en emulador/dispositivo (`API 24+`), o compilar con `./gradlew assembleDebug`.
